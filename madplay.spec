@@ -6,6 +6,11 @@ Source0:	http://prdownloads.sourceforge.net/mad/%{name}-%{version}.tar.bz2
 License:	GPL
 Group:		Sound
 URL:		https://www.underbit.com/products/mad/
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:  pkgconfig(mad) >= 0.15.0b
 BuildRequires:  pkgconfig(id3tag) >= 0.15.0b
 BuildRequires:  pkgconfig(esound)
